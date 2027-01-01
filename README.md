@@ -37,7 +37,7 @@
 | **itch.io** | **$39 One-Time** (Windows, macOS & Linux) | [docuforge.itch.io/docuforge-clipcut-pro](https://docuforge.itch.io/docuforge-clipcut-pro) |
 | **Whop** | **$39 One-Time** + 40% Affiliate Program | [whop.com/docuforge-studio/docuforge-clipcut-pro](https://whop.com/docuforge-studio/docuforge-clipcut-pro/) |
 | **Ko-fi Shop** | **$39 One-Time** / Free Pack Available | [ko-fi.com/s/a2e6329f82](https://ko-fi.com/s/a2e6329f82) |
-| **Microsoft Store** | Windows MSIX Package *(in certification)* | [apps.microsoft.com/detail/9P60FK9SZF67](https://apps.microsoft.com/detail/9P60FK9SZF67) |
+| **Microsoft Store** | **LIVE — Free Trial (Zero SmartScreen)** | [apps.microsoft.com/detail/9P60FK9SZF67](https://apps.microsoft.com/detail/9P60FK9SZF67) |
 
 ---
 
